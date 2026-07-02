@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+Debug/
+Release/
+
+# ASP.NET secrets
+appsettings.Development.json
+
+# Node modules (if using Angular/React)
+node_modules/
